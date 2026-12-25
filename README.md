@@ -46,3 +46,14 @@ Send your Phase-2 prompt (e.g. cloud sync, OCR Persian/English formulas, auto-su
 - **Built with:** Vanilla HTML/CSS/JS, `@xenova/transformers` (Whisper in-browser), service worker. No build step.
 - **Run:** serve the folder over http — `npx serve .` or `python -m http.server 8000` — then open on laptop/phone; Add to Home Screen to install.
 - **Change:** `js/scanner.js` (warp), `js/voice.js` (STT), `index.html`, `css/`. **Do NOT touch:** `sw.js` cache names casually (bumping breaks offline cache), `design-system/`.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
